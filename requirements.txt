@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+torch
+pyarrow
+# only for some experiments in src/
+catboost
+xgboost
+aeon

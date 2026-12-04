@@ -1,0 +1,11 @@
+# competition data (not ours to redistribute) and large rebuildable artefacts
+data/
+cache/
+*.zip
+*.npy
+*.npz
+*.parquet
+catboost_info/
+.dist/
+__pycache__/
+*.pyc
